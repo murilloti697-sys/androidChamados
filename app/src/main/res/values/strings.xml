@@ -1,0 +1,106 @@
+<resources>
+    <string name="app_name">EliteTech CRM</string>
+    
+    <!-- Login -->
+    <string name="login_title">Entrar</string>
+    <string name="login_usuario">Usuário</string>
+    <string name="login_senha">Senha</string>
+    <string name="login_button">Entrar</string>
+    <string name="login_esqueci_senha">Esqueci minha senha</string>
+    <string name="login_erro">Erro no login</string>
+    <string name="login_carregando">Entrando...</string>
+    <string name="login_hint_usuario">Digite seu usuário</string>
+    <string name="login_hint_senha">Digite sua senha</string>
+    <string name="login_nao_registrado">Não está registrado?</string>
+    <string name="login_contato_admin">Contate o administrador</string>
+    <string name="login_criar_conta">Criar nova conta</string>
+    
+    <!-- Cadastro -->
+    <string name="cadastro_title">Criar Nova Conta</string>
+    <string name="cadastro_subtitle">Preencha os dados para criar sua conta</string>
+    <string name="cadastro_nome">Nome Completo:</string>
+    <string name="cadastro_hint_nome">Digite seu nome completo</string>
+    <string name="cadastro_email">Email:</string>
+    <string name="cadastro_hint_email">exemplo@email.com</string>
+    <string name="cadastro_usuario">Usuário:</string>
+    <string name="cadastro_hint_usuario">Digite seu usuário</string>
+    <string name="cadastro_helper_usuario">Mínimo 4 caracteres</string>
+    <string name="cadastro_senha">Senha:</string>
+    <string name="cadastro_hint_senha">Digite sua senha</string>
+    <string name="cadastro_helper_senha">Mínimo 6 caracteres</string>
+    <string name="cadastro_confirmar_senha">Confirmar Senha:</string>
+    <string name="cadastro_hint_confirmar_senha">Confirme sua senha</string>
+    <string name="cadastro_button">Cadastrar</string>
+    <string name="cadastro_ja_tem_conta">Já tem uma conta?</string>
+    <string name="cadastro_fazer_login"> Fazer Login</string>
+    <string name="cadastro_sucesso">Cadastro realizado com sucesso!</string>
+    <string name="cadastro_erro">Erro ao realizar cadastro</string>
+    
+    <!-- Home -->
+    <string name="home_title">Página Inicial</string>
+    <string name="home_subtitle">Sistema de Gestão de Chamados</string>
+    <string name="sobre">Sobre</string>
+    
+    <!-- Novo Chamado -->
+    <string name="novo_chamado_title">Novo Chamado</string>
+    <string name="novo_chamado_titulo">Título</string>
+    <string name="novo_chamado_descricao">Descrição</string>
+    <string name="novo_chamado_prioridade">Prioridade</string>
+    <string name="novo_chamado_anexar_imagem">Anexar Imagem</string>
+    <string name="novo_chamado_button">Criar Chamado</string>
+    <string name="novo_chamado_sucesso">Chamado criado com sucesso!</string>
+    <string name="novo_chamado_erro">Erro ao criar chamado</string>
+    
+    <!-- Lista Chamados -->
+    <string name="lista_chamados_title">Meus Chamados</string>
+    <string name="lista_chamados_vazia">Nenhum chamado encontrado</string>
+    <string name="lista_chamados_carregando">Carregando...</string>
+    
+    <!-- Perfil -->
+    <string name="perfil_title">Perfil</string>
+    <string name="perfil_nome">Nome</string>
+    <string name="perfil_email">E-mail</string>
+    <string name="perfil_login">Login</string>
+    
+    <!-- Configurações -->
+    <string name="configuracoes_title">Configurações</string>
+    <string name="configuracoes_notificacoes">Notificações</string>
+    <string name="configuracoes_tema">Tema</string>
+    <string name="configuracoes_sobre">Sobre o App</string>
+    
+    <!-- Menu -->
+    <string name="menu_home">Página Inicial</string>
+    <string name="menu_novo_chamado">Novo Chamado</string>
+    <string name="menu_lista_chamados">Meus Chamados</string>
+    <string name="menu_perfil">Perfil</string>
+    <string name="menu_configuracoes">Configurações</string>
+    <string name="menu_sair">Sair</string>
+    
+    <!-- Prioridades -->
+    <string name="prioridade_baixa">Baixa</string>
+    <string name="prioridade_media">Média</string>
+    <string name="prioridade_alta">Alta</string>
+    <string name="prioridade_urgente">Urgente</string>
+    
+    <!-- Status -->
+    <string name="status_aberto">Aberto</string>
+    <string name="status_andamento">Em Andamento</string>
+    <string name="status_fechado">Fechado</string>
+    
+    <!-- Geral -->
+    <string name="ok">OK</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="sim">Sim</string>
+    <string name="nao">Não</string>
+    <string name="erro">Erro</string>
+    <string name="sucesso">Sucesso</string>
+    <string name="carregando">Carregando...</string>
+    <string name="sem_conexao">Sem conexão com a internet</string>
+    <string name="erro_servidor">Erro no servidor</string>
+    
+    <!-- Permissões -->
+    <string name="permissao_camera">Permissão da Câmera</string>
+    <string name="permissao_camera_mensagem">Este app precisa de acesso à câmera para anexar fotos aos chamados.</string>
+    <string name="permissao_galeria">Permissão da Galeria</string>
+    <string name="permissao_galeria_mensagem">Este app precisa de acesso à galeria para selecionar fotos.</string>
+</resources>

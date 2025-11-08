@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    
+    <!-- Página Inicial -->
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_home"
+        android:title="@string/menu_home" />
+    
+    <!-- Novo Chamado -->
+    <item
+        android:id="@+id/nav_novo_chamado"
+        android:icon="@drawable/ic_add"
+        android:title="@string/menu_novo_chamado" />
+    
+    <!-- Lista de Chamados -->
+    <item
+        android:id="@+id/nav_lista_chamados"
+        android:icon="@drawable/ic_list"
+        android:title="@string/menu_lista_chamados" />
+    
+    <!-- Divisor -->
+    <item android:title="">
+        <menu>
+            <!-- Perfil -->
+            <item
+                android:id="@+id/nav_perfil"
+                android:icon="@drawable/ic_person"
+                android:title="@string/menu_perfil" />
+            
+            <!-- Configurações -->
+            <item
+                android:id="@+id/nav_configuracoes"
+                android:icon="@drawable/ic_settings"
+                android:title="@string/menu_configuracoes" />
+            
+            <!-- Sair -->
+            <item
+                android:id="@+id/nav_sair"
+                android:icon="@drawable/ic_logout"
+                android:title="@string/menu_sair" />
+        </menu>
+    </item>
+    
+</menu>
